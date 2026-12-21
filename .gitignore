@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Firebase / cache
+.firebase/
+.firebase_cache/
+
+# Arduino
+*.ino.bin
+*.ino.elf
+*.ino.map
+
+# Optional — exclude face-api models if large
+# public/models/
